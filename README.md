@@ -7,8 +7,4 @@ Results-driven Junior Business Analyst with comprehensive training in requiremen
 
 ## Key Skills
 * **Requirements:** Elicitation, User Stories (INVEST), Use Cases, and Change Management.
-* **Technical:** SQL, API (Postman), Git, and SDLC (Agile/Scrum/Kanban).
-* **Modeling:** Visualizing processes via UML, BPMN, and ER diagrams.
-* **Tools:** Expert user of Jira and Confluence for backlog management.
-* **Strategy:** Stakeholder mapping, MVP definition, and Product Roadmapping.
-* **Design:** Prototyping and UX fundamentals.
+* **Technical:** Git and SDLC (Agile/Scrum/Kanban).
