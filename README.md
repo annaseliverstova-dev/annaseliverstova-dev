@@ -2,7 +2,7 @@
 
 I'm a Junior Business Analyst interested in business processes, data analysis, and finding effective solutions.
 
-🛠️ Skills
+### 🛠️ Skills
 
 Business Analysis & Requirements Engineering
 
@@ -14,7 +14,7 @@ SQL, Databases, APIs & Postman
 
 GenAI tools
 
-🤝 Soft Skills
+### 🤝 Soft Skills
 
 Analytical thinking
 
