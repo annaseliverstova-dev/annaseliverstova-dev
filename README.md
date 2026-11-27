@@ -1,10 +1,15 @@
 ## Hi there 👋
 
-# Junior Business Analyst
+#I'm a Junior Business Analyst with knowledge of:
 
-## Professional Profile
-Results-driven Junior Business Analyst with comprehensive training in requirements engineering and technical analysis. Skilled in translating business needs into clear, actionable technical specifications.
+Business Analysis & Requirements Engineering
 
-## Key Skills
-* **Requirements:** Elicitation, User Stories (INVEST), Use Cases, and Change Management.
-* **Technical:** Git and SDLC (Agile/Scrum/Kanban).
+User Stories & Acceptance Criteria
+
+SDLC, Agile, Scrum & Kanban
+
+SQL & Databases
+
+APIs & Postman
+
+GenAI tools
